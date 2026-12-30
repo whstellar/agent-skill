@@ -2,9 +2,9 @@
 
 # agent skill
 
-共 **7** 个 · 约 **148.2 万字** · **850** 张配图
+共 **8** 个 · 约 **221.2 万字** · **925** 张配图
 
-<sub>最近更新 2026-12-30 20:48</sub>
+<sub>最近更新 2026-12-30 20:49</sub>
 
 </div>
 
@@ -24,6 +24,7 @@
 | <img src="弱点/cover.jpeg" width="76" alt="《人性的弱点：增订全译版》"> | <a href="弱点/"><b>《人性的弱点：增订全译版》</b></a><br><sub>[美]戴尔.卡耐基 · 湖南文艺出版社</sub> | [md](弱点/弱点.md) | 13.4 万字<br>6 图<br><sub>2026-12-30</sub> |
 | <img src="微观-skill/cover.jpg" width="76" alt="微观经济学（第三版）"> | <a href="微观-skill/"><b>微观经济学（第三版）</b></a><br><sub>【美】达龙·阿西莫格鲁；戴维·莱布森；约翰·A.李斯特</sub> | [md](微观-skill/微观-skill.md) | 53.5 万字<br>531 图<br><sub>2026-10-26</sub> |
 | <img src="小岛-skill/cover.jpeg" width="76" alt="小岛经济学"> | <a href="小岛-skill/"><b>小岛经济学</b></a><br><sub>彼得·希夫 · 中信出版社</sub> | [md](小岛-skill/小岛-skill.md) | 8.7 万字<br>187 图<br><sub>2026-10-23</sub> |
+| <img src="心理学/cover.jpg" width="76" alt="社会心理学纲要(第6版)（迈尔斯《社会心理学》的精华版） (社会心理学精品译丛)"> | <a href="心理学/"><b>社会心理学纲要(第6版)（迈尔斯《社会心理学》的精华版） (社会心理学精品译丛)</b></a><br><sub>戴维·迈尔斯 (David G.Myers) · 人民邮电出版社</sub> | [md](心理学/心理学.md) | 73 万字<br>75 图<br><sub>2026-12-30</sub> |
 | <img src="原理/cover.jpg" width="76" alt="经济学原理(第7版)宏观经济学分册"> | <a href="原理/"><b>经济学原理(第7版)宏观经济学分册</b></a><br><sub>曼昆 (n.gregory Mankiw) · 北京大学出版社</sub> | [md](原理/原理.md) | 29 万字<br>1 图<br><sub>2026-12-30</sub> |
 
 ---
