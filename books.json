@@ -82,5 +82,17 @@
     "pdf": false,
     "epub": false,
     "updated": "2026-12-30"
+  },
+  "心理学": {
+    "title": "社会心理学纲要(第6版)（迈尔斯《社会心理学》的精华版） (社会心理学精品译丛)",
+    "author": "戴维·迈尔斯 (David G.Myers)",
+    "publisher": "人民邮电出版社",
+    "language": "zh",
+    "chars": 730359,
+    "images": 75,
+    "cover": "cover.jpg",
+    "pdf": false,
+    "epub": false,
+    "updated": "2026-12-30"
   }
 }
