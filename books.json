@@ -46,5 +46,17 @@
     "pdf": false,
     "epub": false,
     "updated": "2026-10-26"
+  },
+  "原理": {
+    "title": "经济学原理(第7版)宏观经济学分册",
+    "author": "曼昆 (n.gregory Mankiw)",
+    "publisher": "北京大学出版社",
+    "language": "zh",
+    "chars": 290205,
+    "images": 1,
+    "cover": "cover.jpg",
+    "pdf": false,
+    "epub": false,
+    "updated": "2026-12-30"
   }
 }
